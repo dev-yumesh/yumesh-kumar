@@ -1,26 +1,23 @@
 # Yumesh Kumar — Portfolio
 
-Personal portfolio website for Yumesh Kumar, Full Stack Developer.
+Personal portfolio of Yumesh Kumar, Full Stack Developer (React Native, React, Next.js, Node.js, TypeScript).
 
-## Tech
-- HTML
-- CSS
-- JavaScript
-- GitHub Pages
+Live site: https://dev-yumesh.github.io/yumesh-kumar/
 
-## Deploy on GitHub Pages
+## Contents
 
-1. Create a repository named `yourusername.github.io`.
-2. Upload `index.html`, `style.css`, and `script.js`.
-3. Go to **Settings → Pages**.
-4. Select **Deploy from a branch**.
-5. Select `main` and `/ (root)`.
-6. Save.
+- `index.html` — page content (about, skills, experience, projects, contact)
+- `style.css` — styles
+- `script.js` — mobile menu and scroll reveal
+- `Yumesh_Kumar_Full_Stack_Developer.pdf` — current CV, linked from the "Download CV" buttons
 
-Portfolio URL:
-`https://yourusername.github.io/`
+## Updating
+
+Edit the files and push to `main`. GitHub Pages redeploys the site automatically.
+When the CV changes, replace the PDF with the same file name so the links keep working.
 
 ## Contact
+
 - Email: devyumesh@gmail.com
 - GitHub: https://github.com/dev-yumesh
 - LinkedIn: https://linkedin.com/in/yumesh-kumar/
